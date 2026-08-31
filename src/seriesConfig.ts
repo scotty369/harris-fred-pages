@@ -1,0 +1,101 @@
+import type { SeriesDefinition } from "./types";
+
+// Series chosen for relevance to a construction firm: material costs,
+// labor market, financing conditions, and building activity.
+export const SERIES: SeriesDefinition[] = [
+  {
+    id: "WPUSI012011",
+    label: "PPI: Construction Materials",
+    unit: "Index, 1982=100",
+    category: "materials",
+    description: "Producer price trend for materials used across construction projects.",
+    format: "index",
+  },
+  {
+    id: "WPU081",
+    label: "PPI: Lumber & Wood Products",
+    unit: "Index, 1982=100",
+    category: "materials",
+    description: "Tracks lumber cost swings that hit framing and structural budgets.",
+    format: "index",
+  },
+  {
+    id: "WPU101",
+    label: "PPI: Steel Mill Products",
+    unit: "Index, 1982=100",
+    category: "materials",
+    description: "Steel pricing trend, relevant to structural and rebar costs.",
+    format: "index",
+  },
+  {
+    id: "WPU1321",
+    label: "PPI: Concrete Ingredients",
+    unit: "Index, 1982=100",
+    category: "materials",
+    description: "Cost trend for concrete, sand, gravel, and related aggregates.",
+    format: "index",
+  },
+  {
+    id: "USCONS",
+    label: "Construction Employment",
+    unit: "Thousands of persons",
+    category: "labor",
+    description: "All-employee headcount in the construction sector nationally.",
+    format: "thousands",
+  },
+  {
+    id: "CES2000000008",
+    label: "Avg. Hourly Earnings: Construction",
+    unit: "USD per hour",
+    category: "labor",
+    description: "Wage trend for construction workers, a proxy for labor cost pressure.",
+    format: "level",
+  },
+  {
+    id: "MORTGAGE30US",
+    label: "30-Year Fixed Mortgage Rate",
+    unit: "Percent",
+    category: "financing",
+    description: "Benchmark financing cost that shapes residential project demand.",
+    format: "percent",
+  },
+  {
+    id: "DGS10",
+    label: "10-Year Treasury Yield",
+    unit: "Percent",
+    category: "financing",
+    description: "Broad benchmark rate influencing commercial construction lending.",
+    format: "percent",
+  },
+  {
+    id: "TTLCONS",
+    label: "Total Construction Spending",
+    unit: "Millions USD, annual rate",
+    category: "activity",
+    description: "Aggregate public + private construction put-in-place spending.",
+    format: "level",
+  },
+  {
+    id: "HOUST",
+    label: "Housing Starts",
+    unit: "Thousands, annual rate",
+    category: "activity",
+    description: "New residential construction starts, a leading demand signal.",
+    format: "thousands",
+  },
+  {
+    id: "PERMIT",
+    label: "Building Permits",
+    unit: "Thousands, annual rate",
+    category: "activity",
+    description: "Authorized new housing units, a forward indicator of upcoming work.",
+    format: "thousands",
+  },
+];
+
+export const CATEGORY_LABELS: Record<SeriesDefinition["category"], string> = {
+  materials: "Material Costs",
+  labor: "Labor Market",
+  financing: "Financing Conditions",
+  activity: "Construction Activity",
+};
